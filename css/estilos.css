@@ -1,0 +1,212 @@
+/* =========================================================
+   ESTILOS GERAIS - Site: Fogão Acessível
+   ========================================================= */
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #F4F1EA;
+  color: #2B2B2B;
+  line-height: 1.6;
+}
+
+/* CABEÇALHO */
+.cabecalho {
+  background-color: #1F5C4C;
+  color: #FFFFFF;
+  padding: 32px 16px;
+  text-align: center;
+}
+
+.cabecalho h1 {
+  margin: 0;
+  font-size: 2rem;
+}
+
+.cabecalho p {
+  margin: 8px 0 0;
+  font-size: 1.1rem;
+  font-style: italic;
+}
+
+/* NAVEGAÇÃO */
+.navegacao {
+  background-color: #16443A;
+  padding: 12px 16px;
+  text-align: center;
+}
+
+.navegacao a {
+  color: #FFFFFF;
+  text-decoration: none;
+  margin: 0 14px;
+  font-weight: bold;
+}
+
+.navegacao a:hover {
+  text-decoration: underline;
+}
+
+/* CONTEÚDO PRINCIPAL */
+.conteudo {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 24px 16px;
+}
+
+/* CARTÕES DE SEÇÃO */
+.secao {
+  background-color: #FFFFFF;
+  border-radius: 10px;
+  padding: 24px;
+  margin-bottom: 32px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.secao h2 {
+  color: #1F5C4C;
+  border-bottom: 3px solid #E8A33D;
+  padding-bottom: 8px;
+}
+
+.secao h3 {
+  color: #16443A;
+}
+
+/* SEÇÃO 1 - PROJETISTA */
+.foto-projetista {
+  float: left;
+  margin: 0 20px 10px 0;
+  text-align: center;
+}
+
+.foto-projetista img {
+  width: 140px;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 4px solid #E8A33D;
+  background-color: #DDD;
+}
+
+.foto-projetista figcaption {
+  font-size: 0.8rem;
+  color: #555;
+  margin-top: 6px;
+}
+
+.destaque {
+  background-color: #FDE9C8;
+}
+
+.citacao {
+  border-left: 4px solid #E8A33D;
+  margin: 16px 0;
+  padding: 8px 16px;
+  background-color: #FBF7EE;
+  font-style: italic;
+}
+
+.limpar {
+  clear: both;
+}
+
+/* SEÇÃO 2 - INTERFACE DO FOGÃO */
+.figura-interface {
+  text-align: center;
+  margin: 20px 0;
+}
+
+.placeholder-imagem {
+  width: 100%;
+  max-width: 600px;
+  height: 340px;
+  margin: 0 auto;
+  background-color: #EDEDED;
+  border: 3px dashed #B0B0B0;
+  border-radius: 8px;
+  box-sizing: border-box;
+  padding: 20px;
+}
+
+.placeholder-imagem p {
+  color: #777;
+  font-weight: bold;
+  margin-top: 110px;
+}
+
+.figura-interface img {
+  max-width: 100%;
+  border-radius: 8px;
+  border: 2px solid #CCC;
+}
+
+.figura-interface figcaption {
+  font-size: 0.9rem;
+  color: #555;
+  margin-top: 8px;
+}
+
+/* TABELA DE PRINCÍPIOS */
+.tabela-principios {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 16px 0;
+}
+
+.tabela-principios th {
+  background-color: #1F5C4C;
+  color: #FFFFFF;
+  padding: 8px;
+  border: 1px solid #CCC;
+  text-align: left;
+}
+
+.tabela-principios td {
+  padding: 8px;
+  border: 1px solid #CCC;
+}
+
+.tabela-principios tr.linha-alternada {
+  background-color: #FBF7EE;
+}
+
+/* SEÇÃO 3 - MANUAL DE UTILIZAÇÃO */
+.lista-comandos dt {
+  font-weight: bold;
+  color: #1F5C4C;
+}
+
+.lista-comandos dd {
+  margin: 0 0 12px 20px;
+}
+
+.passo-a-passo {
+  padding-left: 20px;
+}
+
+.aviso-seguranca {
+  background-color: #FBEAEA;
+  border-left: 4px solid #C0392B;
+  padding: 12px 16px;
+  border-radius: 4px;
+}
+
+/* RODAPÉ */
+.rodape {
+  background-color: #16443A;
+  color: #FFFFFF;
+  text-align: center;
+  padding: 20px 16px;
+}
+
+.rodape p {
+  margin: 0;
+}
+
+.rodape address {
+  font-style: normal;
+  margin-top: 6px;
+  font-size: 0.9rem;
+}
